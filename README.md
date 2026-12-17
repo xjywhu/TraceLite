@@ -16,6 +16,7 @@
   <a href="#overview">Overview</a> ·
   <a href="#method">Method</a> ·
   <a href="#case-study">Case Study</a> ·
+  <a href="#sample">Sample</a> ·
   <a href="#quick-start">Quick Start</a>
 </p>
 
@@ -34,8 +35,6 @@ TraceLite compresses software engineering agent trajectories through optical com
 3. **Remove recent overlap.** Remove shared content from earlier recent observations while preserving the latest evidence and non-overlapping content.
 4. **Clear pre-edit history.** After a code edit, remove earlier observation payloads while retaining historical tool calls and the current edit's observation.
 
-[Compare a Django tool observation with its 1× and 4× images](examples/Q071.md) to see how resizing changes the token count.
-
 ## Case Study
 
 <p align="center">
@@ -43,6 +42,23 @@ TraceLite compresses software engineering agent trajectories through optical com
 </p>
 
 In Django issue **13807**, **HOC** compresses older observations, **OR** removes repeated content, and **EC** clears pre-edit observations after edits. TraceLite resolves the issue with **14 tool calls** and **70.4K input tokens**, versus Vanilla's unsuccessful **23 calls** and **162.4K tokens** (**56.6% fewer input tokens**).
+
+## Sample
+
+<table>
+  <tr>
+    <th width="50%">1× · Full resolution</th>
+    <th width="50%">4× · Compressed</th>
+  </tr>
+  <tr>
+    <td valign="top"><a href="examples/assets/Q071-1x.png"><img src="examples/assets/Q071-1x.png" alt="Django search results at full resolution, 1495 × 2674 pixels" width="100%"></a></td>
+    <td valign="top"><a href="examples/assets/Q071-4x.png"><img src="examples/assets/Q071-4x.png" alt="The same Django search results at the 4× image budget, 554 × 992 pixels" width="100%"></a></td>
+  </tr>
+</table>
+
+The [original Django search results](examples/Q071.md#original-observation) span **106 lines** and contain **2,219 text tokens**. The 1× image uses an estimated **2,765 visual tokens**, and the 4× image uses an estimated **670 visual tokens**. At the 4× budget, this observation uses **69.8% fewer tokens** than the original text.
+
+[View the full example and token calculations](examples/Q071.md)
 
 ## Quick Start
 
