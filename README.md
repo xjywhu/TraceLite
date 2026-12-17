@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="assets/figures/tracelite-wordmark.png" alt="TraceLite" width="400">
+  <img src="assets/figures/tracelite-header.png" alt="TraceLite" width="520">
 </h1>
 
 <p align="center">
@@ -8,10 +8,6 @@
   <img src="https://img.shields.io/badge/Tool-Agnostic-8250DF?style=flat-square" alt="Tool-Agnostic">
   <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.11+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="MIT License"></a>
-</p>
-
-<p align="center">
-  <img src="assets/figures/tracelite-logo.png" alt="TraceLite logo" width="460">
 </p>
 
 <p align="center">
