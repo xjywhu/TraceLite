@@ -34,6 +34,8 @@ TraceLite compresses software engineering agent trajectories through optical com
 3. **Remove recent overlap.** Remove shared content from earlier recent observations while preserving the latest evidence and non-overlapping content.
 4. **Clear pre-edit history.** After a code edit, remove earlier observation payloads while retaining historical tool calls and the current edit's observation.
 
+[Compare a Django tool observation with its 1× and 4× images](examples/Q071.md) to see how resizing changes the token count.
+
 ## Case Study
 
 <p align="center">
