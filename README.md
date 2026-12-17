@@ -54,9 +54,7 @@ In Django issue **13807**, **HOC** compresses older observations, **OR** removes
   </tr>
 </table>
 
-The [original Django search results](examples/Q071.md#original-observation) span **106 lines** and contain **2,219 text tokens**. The 1× image uses an estimated **2,765 visual tokens**, and the 4× image uses an estimated **670 visual tokens**. At the 4× budget, this observation uses **69.8% fewer tokens** than the original text.
-
-[View the full example and token calculations](examples/Q071.md)
+<p align="center">•&nbsp;SWE-bench Verified &emsp; •&nbsp;<code>django__django-13279</code> &emsp; •&nbsp;Step 2 &emsp; •&nbsp;<a href="examples/Q071.md#original-observation">Observation</a></p>
 
 ## Quick Start
 
