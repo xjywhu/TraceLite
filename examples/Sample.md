@@ -4,7 +4,7 @@ This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, t
 
 | Representation | Dimensions | Text tokens | Estimated visual tokens |
 |:---|---:|---:|---:|
-| [Original observation](#original-observation) | — | 2,219 | — |
+| [Original observation](#original-text-observation) | — | 2,219 | — |
 | [Full-resolution image (1×)](assets/Q071-1x.png) | 1,495 × 2,674 px | — | 2,765 |
 | [Compressed image (4× budget)](assets/Q071-4x.png) | 554 × 992 px | — | **670** |
 
@@ -25,7 +25,7 @@ This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, t
   </tr>
 </table>
 
-## Original observation
+## Original Text Observation
 
 ```text
 <returncode>0</returncode>
