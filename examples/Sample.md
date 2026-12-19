@@ -2,18 +2,20 @@
 
 This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, tool output 2 · Observation
 
-| Representation | Dimensions | Text tokens | Estimated visual tokens |
-|:---|---:|---:|---:|
-| [Original observation](#original-text-observation) | — | 2,219 | — |
-| [Full-resolution image (1×)](assets/Q071-1x.png) | 1,495 × 2,674 px | — | 2,765 |
-| [Compressed image (4× budget)](assets/Q071-4x.png) | 554 × 992 px | — | **670** |
+We count text tokens with `tiktoken` (`cl100k_base`). For `gpt-5.6-luna` at `detail=high`, we estimate visual tokens with TraceLite’s [`luna_patch32_high_20260906_v2`](../Tracelite/src/swe_memory_policy/vision_tokens.py) estimator.
+
+| Representation | Text tokens | Estimated visual tokens |
+|:---|---:|---:|
+| [Original observation](#original-text-observation) | 2,219 | — |
+| [Full-resolution image (1×)](assets/Q071-1x.png) | — | 2,765 |
+| [Compressed image (4× budget)](assets/Q071-4x.png) | — | **670** |
 
 ## HOC image sample
 
 <table>
   <tr>
-    <th width="50%" align="center">1× · 2,765 visual tokens</th>
-    <th width="50%" align="center">4× budget · 670 visual tokens</th>
+    <th width="50%" align="center">1×</th>
+    <th width="50%" align="center">4× budget</th>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
