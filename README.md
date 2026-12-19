@@ -45,8 +45,8 @@ In Django issue **13807**, **HOC** compresses older observations, **OR** removes
 
 <table>
   <tr>
-    <th width="50%">1× · Full resolution</th>
-    <th width="50%">4× · Compressed</th>
+    <th width="50%">1×</th>
+    <th width="50%">4×</th>
   </tr>
   <tr>
     <td valign="top"><a href="examples/assets/1×.png"><img src="examples/assets/1×.png" alt="Django search results at full resolution (1×)" width="100%"></a></td>
