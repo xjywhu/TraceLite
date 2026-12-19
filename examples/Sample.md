@@ -7,22 +7,22 @@ We count text tokens with `tiktoken` using the `cl100k_base` encoding. We estima
 | Representation | Dimensions | Text tokens | Estimated visual tokens |
 |:---|---:|---:|---:|
 | [Original observation](#original-text-observation) | — | 2,219 | — |
-| [Baseline image (1×)](assets/Q071-1x.png) | 1,120 × 2,003 px | — | 2,205 |
-| [Compressed image (4× budget)](assets/Q071-4x.png) | **555 × 992 px** | — | **558** |
+| [Baseline image (1×)](assets/1×.png) | 1,120 × 2,003 px | — | 2,205 |
+| [Compressed image (4×)](assets/4×.png) | **555 × 992 px** | — | **558** |
 
 ## HOC image sample
 
 <table>
   <tr>
     <th width="50%" align="center">1×</th>
-    <th width="50%" align="center">4× budget</th>
+    <th width="50%" align="center">4×</th>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://raw.githubusercontent.com/xjywhu/TraceLite/main/examples/assets/Q071-1x.png"><img src="assets/Q071-1x.png" width="420" alt="Full-resolution Django search results"></a>
+      <a href="https://raw.githubusercontent.com/xjywhu/TraceLite/main/examples/assets/1×.png"><img src="assets/1×.png" width="420" alt="Full-resolution Django search results"></a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://raw.githubusercontent.com/xjywhu/TraceLite/main/examples/assets/Q071-4x.png"><img src="assets/Q071-4x.png" width="420" alt="Downsampled Django search results"></a>
+      <a href="https://raw.githubusercontent.com/xjywhu/TraceLite/main/examples/assets/4×.png"><img src="assets/4×.png" width="420" alt="Downsampled Django search results"></a>
     </td>
   </tr>
 </table>

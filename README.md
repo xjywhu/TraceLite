@@ -49,8 +49,8 @@ In Django issue **13807**, **HOC** compresses older observations, **OR** removes
     <th width="50%">4× · Compressed</th>
   </tr>
   <tr>
-    <td valign="top"><a href="examples/assets/Q071-1x.png"><img src="examples/assets/Q071-1x.png" alt="Django search results at full resolution, 1495 × 2674 pixels" width="100%"></a></td>
-    <td valign="top"><a href="examples/assets/Q071-4x.png"><img src="examples/assets/Q071-4x.png" alt="The same Django search results at the 4× image budget, 554 × 992 pixels" width="100%"></a></td>
+    <td valign="top"><a href="examples/assets/1×.png"><img src="examples/assets/1×.png" alt="Django search results at full resolution (1×)" width="100%"></a></td>
+    <td valign="top"><a href="examples/assets/4×.png"><img src="examples/assets/4×.png" alt="The same Django search results at 4× compression" width="100%"></a></td>
   </tr>
 </table>
 
@@ -71,4 +71,4 @@ Tracelite/.venv/bin/tracelite-render /path/to/task.traj.json \
   --output-dir artifacts/history
 ```
 
-The renderer defaults to a 4× image budget and keeps the latest three observation/action groups as text.
+By default, the renderer targets 4× compression and keeps the latest three observation/action groups as text.
