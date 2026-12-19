@@ -2,7 +2,7 @@
 
 This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, tool output 2 · Observation
 
-We count text tokens with `tiktoken` using the `cl100k_base` encoding. We estimate visual one  token per 32 × 32 px patch
+We count text tokens with `tiktoken` using the `cl100k_base` encoding. We estimate one visual token per 32 × 32 px patch.
 
 | Representation | Dimensions | Text tokens | Estimated visual tokens |
 |:---|---:|---:|---:|
