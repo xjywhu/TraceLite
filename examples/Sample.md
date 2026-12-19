@@ -2,13 +2,13 @@
 
 This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, tool output 2 · Observation
 
-We count text tokens with `tiktoken` (`cl100k_base`). For `gpt-5.6-luna` at `detail=high`, we estimate visual tokens with TraceLite’s [`luna_patch32_high_20260906_v2`](../Tracelite/src/swe_memory_policy/vision_tokens.py) estimator.
+We count text tokens with `tiktoken` using the `cl100k_base` encoding. We estimate visual tokens from the canvas dimensions below, counting one token per 32 × 32 px patch, including partial patches at the edges.
 
-| Representation | Text tokens | Estimated visual tokens |
-|:---|---:|---:|
-| [Original observation](#original-text-observation) | 2,219 | — |
-| [Full-resolution image (1×)](assets/Q071-1x.png) | — | 2,765 |
-| [Compressed image (4× budget)](assets/Q071-4x.png) | — | **670** |
+| Representation | Dimensions | Text tokens | Estimated visual tokens |
+|:---|---:|---:|---:|
+| [Original observation](#original-text-observation) | — | 2,219 | — |
+| [Baseline image (1×)](assets/Q071-1x.png) | 1,120 × 2,003 px | — | 2,205 |
+| [Compressed image (4× budget)](assets/Q071-4x.png) | **555 × 992 px** | — | **558** |
 
 ## HOC image sample
 
