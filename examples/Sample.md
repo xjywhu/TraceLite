@@ -1,4 +1,4 @@
-# OCR compression performance.
+# Preliminary Study Case
 
 This sample comes from SWE-bench Verified · `django__django-13279` · Step 2, tool output 2 · Observation
 
