@@ -54,7 +54,7 @@ In Django issue **13807**, **HOC** compresses older observations, **OR** removes
   </tr>
 </table>
 
-<p align="center">•&nbsp;SWE-bench Verified &emsp; •&nbsp;<code>django__django-13279</code> &emsp; •&nbsp;Step 2 &emsp; •&nbsp;<a href="examples/Sample.md#original-text-observation">Observation</a></p>
+<p align="center">•&nbsp;SWE-bench Verified &emsp; •&nbsp;<code>django__django-13279</code> &emsp; •&nbsp;Step 2 &emsp; •&nbsp;Observation</p>
 
 ## Quick Start
 
