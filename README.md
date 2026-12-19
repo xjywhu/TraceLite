@@ -70,5 +70,3 @@ Tracelite/.venv/bin/python -m pip install -e ./Tracelite
 Tracelite/.venv/bin/tracelite-render /path/to/task.traj.json \
   --output-dir artifacts/history
 ```
-
-By default, the renderer targets 4× compression and keeps the latest three observation/action groups as text.
