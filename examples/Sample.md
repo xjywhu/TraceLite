@@ -6,9 +6,9 @@ We count text tokens with `tiktoken` using the `cl100k_base` encoding. We estima
 
 | Representation | Dimensions | Text tokens | Estimated visual tokens |
 |:---|---:|---:|---:|
-| [Original observation](#original-text-observation) | — | 2,219 | — |
-| [Baseline image (1×)](assets/1×.png) | 1,120 × 2,003 px | — | 2,205 |
-| [Compressed image (4×)](assets/4×.png) | **555 × 992 px** | — | **558** |
+| Text Observation | — | 2,219 | — |
+| 1× Image | 1,120 × 2,003 px | — | 2,205 |
+| 4× Image | **555 × 992 px** | — | **558** |
 
 ## HOC image sample
 
