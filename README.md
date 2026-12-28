@@ -62,11 +62,14 @@ On Ubuntu/Debian with **Python 3.11+**:
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y python3-venv fonts-dejavu-core fonts-noto-cjk
+sudo apt-get install -y git python3-venv fonts-dejavu-core fonts-noto-cjk
+
 git clone https://github.com/xjywhu/TraceLite.git
 cd TraceLite
-python3 -m venv Tracelite/.venv
-Tracelite/.venv/bin/python -m pip install -e ./Tracelite
-Tracelite/.venv/bin/tracelite-render /path/to/task.traj.json \
-  --output-dir artifacts/history
+
+python3 -m venv .venv
+source .venv/bin/activate
+
+pip install -e "./Tracelite[test]"
+pytest -q Tracelite/tests/test_rendering.py
 ```
