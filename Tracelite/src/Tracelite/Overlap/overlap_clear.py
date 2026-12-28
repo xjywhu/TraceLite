@@ -1,10 +1,10 @@
 import json
 from pathlib import Path
 
-from image_memory.strategies.overlap import (
+from .overlap import (
     _replay_overlap, redact_exact_dependency_lines, _signature,
 )
-from image_memory.strategies.clear import (
+from ..observation.clear import (
     IMAGE_CLEAR_THRESHOLD, _image_input_indexes, filter_image_pages,
     plan_edit_stage_clear, record_file_change, validate_edit_stage_clear,
 )

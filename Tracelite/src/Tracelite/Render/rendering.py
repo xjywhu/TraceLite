@@ -158,20 +158,9 @@ class RenderingStrategy:
         }
 
     def create_transformer(self, root: Path, project_root: str):
-        from image_memory.proxy import RequestTransformer
+        from ..observation.policy import RequestTransformer
 
-        if self.fonts is not None:
-            os.environ.setdefault(
-                "IMAGE_MEMORY_FONT_PATHS",
-                os.pathsep.join(str(self.fonts / name) for name in FONT_FILES),
-            )
-        return RequestTransformer(
-            root=root, session=root.name, instance=root.name,
-            mode=f"image{self.factor}*_recent3_overlap2_clear",
-            project_root=project_root,
-            raster_backend=self.backend, cuda_device=self.cuda_device,
-            image_format=self.image_format,
-        )
+        return RequestTransformer(root, project_root, self)
 
 
 TERMINAL_SANITIZER_POLICY_VERSION = "terminal-sanitize-v1"
