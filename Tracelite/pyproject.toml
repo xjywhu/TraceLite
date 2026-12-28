@@ -15,16 +15,22 @@ dependencies = [
 ]
 
 [project.scripts]
-tracelite-render = "swe_memory_policy.offline:main"
+tracelite-render = "Tracelite.Render.renderer:main"
 
 [project.optional-dependencies]
+gpu = [
+  "cupy-cuda12x==13.6.0",
+  "numpy>=1.26,<2.6",
+  "nvidia-cuda-runtime-cu12==12.6.77",
+  "nvidia-cuda-nvrtc-cu12==12.6.85",
+]
 test = [
   "pytest==8.4.1",
   "ruff==0.12.5",
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/swe_memory_policy"]
+packages = ["src/Tracelite"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
