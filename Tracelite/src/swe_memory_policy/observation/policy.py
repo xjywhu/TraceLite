@@ -5,6 +5,9 @@ from dataclasses import dataclass
 from typing import Any
 
 DEFAULT_RECENT_OA_COUNT = 3
+# Retained for backwards-compatible imports.  The old OA 1..5 all-text
+# exception is deliberately disabled: the recent window applies immediately.
+TEXT_ONLY_THROUGH_OA_COUNT = 0
 
 
 @dataclass(frozen=True)
